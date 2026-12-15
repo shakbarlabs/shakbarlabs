@@ -15,3 +15,10 @@ Free, browser-based tools for product labels, barcodes and thermal printing. Eve
 ## For Shopify stores
 
 [Shakbar: Barcode & Price Tags](https://apps.shopify.com/barcode-tags) prints barcode labels and price tags for your products on sheets or thermal printers.
+
+- Pick a Shopify purchase order or transfer and get one label per unit ordered or received.
+- Uses the barcodes and SKUs your products already have (UPC/EAN, or Code 128 of the SKU).
+- Free plan: 500 labels a month. Pro: $7.99 a month with a 7-day free trial.
+- [Watch the 38-second demo on YouTube](https://youtu.be/kapItpKsSIg) · [App Store listing](https://apps.shopify.com/barcode-tags?utm_source=github&utm_medium=profile&utm_campaign=readme)
+
+Disclosure: Shakbar Labs makes this app.
